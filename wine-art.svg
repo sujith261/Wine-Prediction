@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 300" role="img" aria-label="Illustration of a wine glass and grapes">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#461729"/><stop offset="1" stop-color="#822842"/></linearGradient>
+ <linearGradient id="wine" x2="1" y2=".8"><stop stop-color="#d14f70"/><stop offset=".55" stop-color="#922442"/><stop offset="1" stop-color="#4c1229"/></linearGradient>
+ <linearGradient id="glass" x2="1" y2="0"><stop stop-color="#fff0db" stop-opacity=".32"/><stop offset=".5" stop-color="#fff0db" stop-opacity=".04"/><stop offset="1" stop-color="#fff0db" stop-opacity=".24"/></linearGradient>
+ <radialGradient id="grape" cx=".3" cy=".25" r=".8"><stop stop-color="#b87891"/><stop offset=".42" stop-color="#794362"/><stop offset="1" stop-color="#41243c"/></radialGradient>
+ <linearGradient id="leaf" x2="1" y2="1"><stop stop-color="#d8ae71"/><stop offset="1" stop-color="#946840"/></linearGradient>
+</defs>
+<rect width="540" height="300" rx="24" fill="url(#bg)"/>
+<g fill="none" stroke="#e9bd85" opacity=".24">
+ <circle cx="365" cy="131" r="112"/><circle cx="365" cy="131" r="124"/><circle cx="365" cy="131" r="137"/>
+ <path d="M0 250 Q120 185 237 257 T540 244 M0 260 Q120 195 237 267 T540 254 M0 270 Q120 205 237 277 T540 264"/>
+</g>
+<g fill="#efc790" opacity=".7">
+ <path d="M65 44 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z"/>
+ <path d="M475 55 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z"/>
+ <circle cx="111" cy="82" r="2"/><circle cx="448" cy="38" r="2"/><circle cx="492" cy="110" r="2"/>
+</g>
+<g transform="translate(220 0)">
+ <ellipse cx="81" cy="274" rx="64" ry="8" fill="#2d1222" opacity=".55"/>
+ <path d="M31 35 Q12 92 31 126 Q46 151 76 158 L76 243 Q75 253 55 258 Q37 262 36 266 Q80 274 125 266 Q123 262 105 258 Q85 253 85 243 L85 158 Q115 150 131 126 Q149 92 130 35 Z" fill="url(#glass)" stroke="#f6d9b4" stroke-width="2.4"/>
+ <path d="M24 91 Q81 104 137 91 Q138 113 126 129 Q111 150 81 155 Q51 150 36 129 Q26 115 24 91Z" fill="url(#wine)"/>
+ <ellipse cx="81" cy="92" rx="56" ry="7" fill="#c34c66" stroke="#f0a1a4" stroke-width="1"/>
+ <ellipse cx="81" cy="35" rx="49" ry="7" fill="none" stroke="#f6d9b4" stroke-width="2"/>
+ <path d="M40 46 Q29 72 35 87 M92 166 L92 241" fill="none" stroke="#fff2d9" stroke-width="3" stroke-linecap="round" opacity=".65"/>
+</g>
+<g transform="translate(75 111)">
+ <path d="M77 42 Q91 15 109 2 M91 24 Q63 8 43 21 Q53 44 77 45Z" fill="url(#leaf)" stroke="#efc790" stroke-width="1.5"/>
+ <path d="M91 24 Q116 5 137 17 Q129 37 98 42Z" fill="url(#leaf)" stroke="#efc790" stroke-width="1.5"/>
+ <path d="M49 23 L77 40 M129 20 L99 38" stroke="#765136" fill="none"/>
+ <g stroke="#d499a2" stroke-width=".8">
+  <circle cx="55" cy="55" r="15" fill="url(#grape)"/><circle cx="82" cy="54" r="16" fill="url(#grape)"/><circle cx="107" cy="56" r="15" fill="url(#grape)"/>
+  <circle cx="44" cy="78" r="15" fill="url(#grape)"/><circle cx="69" cy="79" r="16" fill="url(#grape)"/><circle cx="96" cy="80" r="16" fill="url(#grape)"/>
+  <circle cx="56" cy="103" r="15" fill="url(#grape)"/><circle cx="82" cy="104" r="16" fill="url(#grape)"/>
+  <circle cx="69" cy="127" r="14" fill="url(#grape)"/><circle cx="70" cy="147" r="11" fill="url(#grape)"/>
+ </g>
+</g>
+</svg>
